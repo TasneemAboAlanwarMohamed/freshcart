@@ -1,0 +1,5 @@
+export default function brandsPage() {
+  return (
+    <h1>brands page</h1>
+  )
+}
