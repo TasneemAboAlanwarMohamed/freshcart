@@ -24,6 +24,9 @@ export default function OrdersScreen() {
   useEffect(() => {
 
     const fetchOrders = async () => {
+
+      if(!userInfo?.id) return;
+
       const response = await getUserOrders({ id: userInfo.id });
       setOrders(response);
 
